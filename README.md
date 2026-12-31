@@ -19,6 +19,7 @@ Two nodes are connected if they are no more than 7.3 Å apart.
 | `gnm.cpp`   | the program                                                 |
 | `tnt/`      | TNT and JAMA linear-algebra headers (see [Third-party code](#third-party-code)) |
 | `README.md` | this file                                                   |
+| `LICENSE`   | MIT license                                                 |
 
 No other libraries are needed. TNT/JAMA are header-only and come with the code.
 
@@ -166,3 +167,8 @@ The headers in `tnt/` (`tnt_*.h`, `jama_*.h`) are the NIST
 [Template Numerical Toolkit (TNT)](https://math.nist.gov/tnt/) and its JAMA/C++
 linear-algebra port. They are public domain and are included here unmodified so
 the project builds without extra downloads.
+
+## License
+
+`gnm` is released under the [MIT License](LICENSE). The TNT/JAMA headers in
+`tnt/` are public domain and are not covered by it.
