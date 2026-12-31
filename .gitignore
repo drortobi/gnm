@@ -1,0 +1,14 @@
+# Build outputs
+a.out
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Visual Studio / editors
+.vs/
+*.user
+*.suo
+.vscode/
+.idea/
